@@ -1,0 +1,57 @@
+{
+  "particles": {
+    "density": 220,
+    "color": "#ffffff",
+    "size": {
+      "value": 1.3,
+      "random": false
+    },
+    "movement": {
+      "speed": 1.2,
+      "restless": {
+        "enabled": false,
+        "value": 8
+      }
+    },
+    "interactivity": {
+      "on_hover": {
+        "enabled": true,
+        "action": "repulse"
+      },
+      "on_click": {
+        "enabled": true,
+        "action": "big_repulse"
+      },
+      "on_touch": {
+        "enabled": true,
+        "action": "repulse"
+      }
+    }
+  },
+  "image": {
+    "src": {
+      "path": "hui-logo.png",
+      "is_external": false
+    },
+    "size": {
+      "canvas_pct": 65,
+      "min_px": 200,
+      "max_px": 600
+    }
+  },
+  "interactions": {
+    "repulse": {
+      "distance": 100,
+      "strength": 200
+    },
+    "big_repulse": {
+      "distance": 140,
+      "strength": 500
+    },
+    "grab": {
+      "distance": 100,
+      "line_width": 1
+    }
+  },
+  "disabled": false
+}
